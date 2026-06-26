@@ -1,5 +1,14 @@
 # SCU Agent Coremail
 
+> **给 Agent 的安装提示词：**
+> ```
+> 请安装这个学生邮箱技能：https://github.com/chaolan2019/SCU-Agent-Coremail-Skill
+> 我的学生邮箱是 xxx@xxx.edu.cn，客户端专用密码是 xxxx
+> ```
+> 直接把上面的链接和你的邮箱信息发给 Agent，它会自动完成安装和配置。
+
+---
+
 将学生邮箱通过 SMTP+IMAP 接入 Agent，让 Agent 能以用户身份收发邮件、查询收件箱、搜索归档。
 
 仅需用户提供 **邮箱地址** 和 **客户端专用密码**，自动搜索对应学校的邮件服务器配置。
