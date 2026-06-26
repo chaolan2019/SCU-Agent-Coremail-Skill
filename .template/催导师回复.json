@@ -1,0 +1,7 @@
+{
+  "name": "催导师回复",
+  "description": "给导师发邮件，礼貌催促回复",
+  "prompt_hint": "发给哪位导师？关于什么事情？",
+  "subject": "关于 {topic} 的跟进",
+  "body": "{greeting}\n\n之前向您请教关于 {topic} 的问题，想跟您确认一下是否有进一步的指示？\n\n谢谢，\n{your_name}"
+}
